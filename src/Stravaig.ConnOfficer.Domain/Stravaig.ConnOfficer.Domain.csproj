@@ -13,7 +13,7 @@
     <PackageReference Include="KubeOps.KubernetesClient" Version="9.1.2" />
     <PackageReference Include="KubernetesClient" Version="15.0.1"/>
     <PackageReference Include="MediatR" Version="12.4.1" />
-    <PackageReference Include="YamlDotNet" Version="16.2.0"/>
+    <PackageReference Include="YamlDotNet" Version="18.1.2"/>
   </ItemGroup>
 
 </Project>
